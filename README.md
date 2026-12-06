@@ -37,7 +37,7 @@ be provider-neutral: `AGENTS.md` and skills work with most coding agents.
 1. **Get the template.** Either click *Use this template* on GitHub, or:
 
    ```bash
-   git clone https://github.com/<your-account>/agentic-coding-templates.git
+   git clone https://github.com/charliejharrison/agentic-coding-templates.git
    ```
 
    Then copy the folder you want somewhere new, outside this repo:
