@@ -1,0 +1,14 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["organism", "tissue", "cell_type", "condition", "assay", "evidence", "confidence"],
+  "properties": {
+    "organism":  {"type": "string", "description": "Binomial name, e.g. Homo sapiens, or 'unknown'"},
+    "tissue":    {"type": "string", "description": "Tissue or 'unknown'"},
+    "cell_type": {"type": "string", "description": "Cell type or 'unknown'"},
+    "condition": {"type": "string", "description": "Disease, treatment or 'control'; 'unknown' if not stated"},
+    "assay":     {"type": "string", "enum": ["RNA-seq", "scRNA-seq", "ChIP-seq", "ATAC-seq", "bisulfite-seq", "microarray", "other", "unknown"]},
+    "evidence":  {"type": "string", "description": "Verbatim quote(s) from the input supporting the labels"},
+    "confidence": {"type": "string", "enum": ["high", "medium", "low"]}
+  }
+}

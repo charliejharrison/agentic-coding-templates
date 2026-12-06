@@ -1,0 +1,7 @@
+configfile: "config.yaml"
+
+# One rule per step, in workflow/rules/*.smk
+# include: "rules/qc.smk"
+
+rule all:
+    input: []

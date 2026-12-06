@@ -1,0 +1,11 @@
+name: <analysis-name>
+channels: [conda-forge]
+dependencies:
+  - python=3.12
+  - pandas
+  - numpy
+  - matplotlib
+  - scipy
+  - statsmodels
+  - pytest
+  # Pin versions once the analysis settles: conda env export --from-history

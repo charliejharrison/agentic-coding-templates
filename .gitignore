@@ -1,0 +1,6 @@
+# Template repo itself. Each case folder has its own .gitignore that travels with it.
+.DS_Store
+.env
+.env.*
+.claude/settings.local.json
+__pycache__/

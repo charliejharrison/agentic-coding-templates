@@ -1,0 +1,7 @@
+name: <project-name>
+channels: [conda-forge, bioconda]
+dependencies:
+  - python=3.12
+  - snakemake-minimal>=8
+  - pytest
+  # Add tools here with versions pinned, e.g. - kraken2=2.1.3

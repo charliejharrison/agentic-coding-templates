@@ -1,0 +1,35 @@
+# Data: never commit raw or large data. Small test data in data/test/ is the exception.
+data/raw/*
+!data/raw/README.md
+data/processed/*
+!data/processed/README.md
+results/*
+!results/README.md
+*.bam
+*.cram
+*.fastq*
+*.fq*
+*.h5ad
+*.parquet
+
+# Secrets: keep keys out of the repo and out of the agent's reach
+.env
+.env.*
+*.pem
+*.key
+secrets/
+
+# Agent tool local settings (personal, not shared)
+.claude/settings.local.json
+
+# Python / R / notebooks
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.Rhistory
+.RData
+.snakemake/
+
+# OS
+.DS_Store
