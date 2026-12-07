@@ -21,7 +21,7 @@ descriptions, tagging trait records.
 | `AGENTS.md` | Step 3 |
 | `prompts/teacher_v1.md` | Step 4 |
 | `scripts/` | Ready to use; extend in step 6 |
-| `DATA_CARD.md`, `PROMPT_LOG.md` | Step 7 |
+| `DATA_CARD.md` | Step 7 |
 
 ## Steps
 
@@ -80,8 +80,8 @@ fixed seed, excluding every id in data/gold/. Include a test. Wait for my approv
 Read the diff. Check no gold id and no group appears in two splits.
 
 **7 · Record it [Lab norm 4 · P6]**
-Fill in `DATA_CARD.md` (model ID and prompt hash are in each label's `_meta`) and
-`PROMPT_LOG.md`. Commit the prompts, scripts and data card. Commit the data too if
+Fill in `DATA_CARD.md` (model ID and prompt hash are in each label's `_meta`).
+Commit the prompts, scripts and data card. Commit the data too if
 it's small and shareable.
 
 ## Notes

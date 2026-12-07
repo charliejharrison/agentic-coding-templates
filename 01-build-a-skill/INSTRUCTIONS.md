@@ -18,7 +18,7 @@ you do once, or something with no answer you could check.
 | `AGENTS.md` | Step 3 |
 | `.agents/skills/my-skill/` (`SKILL.md`, `scripts/`, `references/`, `assets/`) | Steps 4–6, with the agent |
 | `examples/qc-report/` | A finished example to copy the shape of |
-| `README.md`, `PROMPT_LOG.md` | Step 7 |
+| `README.md` | Step 7 |
 
 `.agents/` is a hidden folder; `ls -a` shows it.
 
@@ -89,8 +89,8 @@ Read the diff. The test must compare with `expected/`, not with the script's own
 In a **new session** (the author shouldn't grade its own work), check the skill is
 listed (`/skills` in Claude Code). Try every prompt in `trigger_prompts.md`; if it
 misfires, fix the `description`. Ask for the task on `case-01` in plain words and
-compare with `expected/` yourself. Then bump `metadata.version`, fill in `README.md`
-and `PROMPT_LOG.md`, and commit. To use it everywhere, copy it to `~/.claude/skills/`
+compare with `expected/` yourself. Then bump `metadata.version`, fill in `README.md`,
+and commit. To use it everywhere, copy it to `~/.claude/skills/`
 (or `~/.agents/skills/`); to share it, put it in a lab skills repo.
 
 ## Chat only, or no AI
@@ -107,4 +107,4 @@ and `PROMPT_LOG.md`, and commit. To use it everywhere, copy it to `~/.claude/ski
 - [ ] Every **D** step is a script with a test against `expected/`.
 - [ ] Triggers on the "yes" prompts, not the "no" ones.
 - [ ] A fresh session reproduced the known answer.
-- [ ] Prompts and model in `PROMPT_LOG.md`; everything committed.
+- [ ] Everything committed.

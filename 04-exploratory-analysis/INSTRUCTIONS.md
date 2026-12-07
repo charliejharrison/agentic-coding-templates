@@ -80,8 +80,7 @@ different method. Report the result whether or not it holds.
 Update its status in `FINDINGS.md`: *checked* or *dropped*.
 
 **7 · Update [P6]**
-Record decisions in `AGENTS.md`, prompts and model in `PROMPT_LOG.md`, fill in
-`README.md`, commit. Check `README.md`'s reproduce steps run from a clean clone.
+Record decisions in `AGENTS.md`, fill in `README.md`, commit. Check `README.md`'s reproduce steps run from a clean clone.
 
 ## Chat only, or no AI
 
@@ -97,4 +96,4 @@ Record decisions in `AGENTS.md`, prompts and model in `PROMPT_LOG.md`, fill in
 - [ ] Known results reproduced before anything new was believed.
 - [ ] Every finding traces to a committed script and figure.
 - [ ] Nothing marked confirmed without a held-out or independent check.
-- [ ] Dead ends recorded; prompts and model in `PROMPT_LOG.md`.
+- [ ] Dead ends recorded.

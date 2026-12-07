@@ -80,7 +80,6 @@ or a synthetic subset. If in doubt, ask before you paste.
 | `AGENTS.md` | Context and rules for the agent: build and test commands, conventions, what it must never do |
 | `CLAUDE.md` | One line, `@AGENTS.md`, so Claude Code reads the same file as other agents |
 | `README.md` | For people: what the project is and how to run it |
-| `PROMPT_LOG.md` | Which model, which prompt, what came out and what you changed (lab norm 4) |
 | `plans/` | Saved plans, one file per task |
 
 Text in `<angle brackets>` is a placeholder for you to replace.

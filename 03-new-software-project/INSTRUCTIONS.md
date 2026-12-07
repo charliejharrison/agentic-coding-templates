@@ -70,7 +70,7 @@ Don't change existing tests. Run pytest at the end and show me the output.
   and AGENTS.md. List problems; don't fix them."*
 
 **8 · Update [P6]**
-Add decisions to `AGENTS.md`, prompts and model to `PROMPT_LOG.md`, commit.
+Add decisions to `AGENTS.md` and commit.
 Repeat steps 5–8 for the next feature, one per session.
 
 ## Chat only, or no AI
@@ -86,4 +86,4 @@ Repeat steps 5–8 for the next feature, one per session.
 - [ ] `AGENTS.md` has build/test commands and rules; a fresh agent found no gaps.
 - [ ] Environment pinned in `environment.yml`.
 - [ ] First feature built from an approved plan; tests pass; diff read by you.
-- [ ] Prompts and model in `PROMPT_LOG.md`; everything committed.
+- [ ] Everything committed.

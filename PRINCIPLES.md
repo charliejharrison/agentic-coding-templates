@@ -66,7 +66,7 @@ Spend the time you save on checking.
 1. People are responsible for their agent's code.
 2. Keep sensitive data out of models.
 3. Establish a baseline for testing.
-4. Record prompts and models (`PROMPT_LOG.md` in every template).
+4. Record prompts and models.
 5. Maintain vendor independence.
 
 ## Skills
