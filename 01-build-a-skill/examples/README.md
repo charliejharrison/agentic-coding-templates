@@ -1,6 +1,6 @@
 # Worked example
 
-`qc-report/` is a complete, small skill matching the example in the talk. Read it
+`qc-report/` is a complete, small example skill. Read it
 before writing your own: it shows the shape to aim for, not a tool to use as-is.
 
 Notice:

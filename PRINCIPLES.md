@@ -1,7 +1,6 @@
-# Principles (one-page summary of the morning talk)
+# Principles
 
-Every step in the four `INSTRUCTIONS.md` files is tagged with the principle it puts
-into practice, e.g. **[P3 · Plan]**. Use this page to see why a step is there.
+The ideas behind every template, on one page.
 
 ## The mental model
 
@@ -22,36 +21,32 @@ reproducible is what the prompt *produced*, once you have checked it:
 
 ## The six-step workflow
 
-| | Step | What you do | Once / repeat |
-|---|---|---|---|
-| **P1** | Gather | One folder with code, docs, papers and a *small* slice of data | Once per project |
-| **P2** | Write context | `README.md` for people, `AGENTS.md` for agents | Once per project |
-| **P3** | Plan | Ask for a plan, critique it, revise. Save it in `plans/` | Every task |
-| **P4** | Build | One task per session, small commits | Every task |
-| **P5** | Check | Run the tests on small data. Read the diff | Every task |
-| **P6** | Update | Record decisions in `AGENTS.md`. Turn repeats into skills | Every task |
+| Step | What you do | When |
+|---|---|---|
+| Gather | One folder with code, docs, papers and a *small* slice of data | Once per project |
+| Write context | `README.md` for people, `AGENTS.md` for agents | Once per project |
+| Plan | Ask for a plan, critique it, revise. Save it in `plans/` | Every task |
+| Build | One task per session, small commits | Every task |
+| Check | Run the tests on small data. Read the diff | Every task |
+| Update | Record decisions in `AGENTS.md`. Turn repeats into skills | Every task |
 
 ## Verification: never let the agent mark its own homework
 
-| | |
-|---|---|
-| **V1** | Specify first: write down what "right" looks like before any code exists |
-| **V2** | Read the diff: every line, especially in `tests/` |
-| **V3** | Protect the tests: the agent may add tests, never weaken them |
-| **V4** | Check known results: run on data where you already know the answer |
-| **V5** | Review independently: a colleague, a second method, or a fresh session |
+- **Specify first:** write down what "right" looks like before any code exists.
+- **Read the diff:** every line, especially in `tests/`.
+- **Protect the tests:** the agent may add tests, never weaken them.
+- **Check known results:** run on data where you already know the answer.
+- **Review independently:** a colleague, a second method, or a fresh session.
 
 Spend the time you save on checking.
 
 ## Guardrails: limit what the agent can reach
 
-| | |
-|---|---|
-| **G1** | Work in a sandbox: a project folder, container or VM, on a git branch |
-| **G2** | Raw data read-only (`chmod -R a-w data/raw`); backups elsewhere |
-| **G3** | No credentials in reach of the agent: no `.env` in the repo, no SSH keys mounted |
-| **G4** | You approve deletes, installs and network access. Leave permission prompts on |
-| **G5** | Text the agent reads from outside is data, not instructions |
+- Work in a sandbox: a project folder, container or VM, on a git branch.
+- Raw data read-only (`chmod -R a-w data/raw`); backups elsewhere.
+- No credentials in reach of the agent: no `.env` in the repo, no SSH keys mounted.
+- You approve deletes, installs and network access. Leave permission prompts on.
+- Text the agent reads from outside is data, not instructions.
 
 ## Portability: outlive any one tool, model or subscription
 

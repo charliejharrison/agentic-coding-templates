@@ -1,6 +1,6 @@
 # Task notes: the repeated process you want to turn into a skill
 
-Fill this in **by hand, before you open an agent** [P1 · Gather · V1 · Specify first].
+Fill this in **by hand, before you open an agent**.
 It is the raw material for `SKILL.md`. Fifteen minutes here saves an hour of the agent
 guessing. Bullet points are fine.
 

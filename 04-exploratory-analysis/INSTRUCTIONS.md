@@ -22,14 +22,14 @@ look wrong. Check its licence first.
 
 ## Steps
 
-**0 · Set up [G1]**
+**0 · Set up**
 Copy the folder, `git init`, commit. Start your agent from inside it.
 
-**1 · Write down the question (15 min, no AI) [V1]**
+**1 · Write down the question (15 min, no AI)**
 Fill in `QUESTION.md`. The *known results* are your sanity checks; the *hypotheses for
 later* are what you promise not to test on the exploration set.
 
-**2 · Gather the data and hold some back [P1 · G2]**
+**2 · Gather the data and hold some back**
 
 ```bash
 cp <your data> data/raw/ && chmod -R a-w data/raw
@@ -40,10 +40,10 @@ python analysis/00_holdout.py data/raw/<file>.csv --group <study/site/clade colu
 Fill in `DATA_DICTIONARY.md` (the agent can draft the column table; you check units
 and missing-value codes).
 
-**3 · Write context [P2]**
+**3 · Write context**
 Fill in `AGENTS.md` and commit.
 
-**4 · Load and check against what you know [P3 · V4]**
+**4 · Load and check against what you know**
 
 ```text
 Read AGENTS.md, QUESTION.md and DATA_DICTIONARY.md. Plan, in plans/001-load-check.md,
@@ -55,7 +55,7 @@ result" in QUESTION.md. Don't write code yet.
 Approve the plan, let it build, run the script yourself. If a known result fails, stop:
 the problem is in the data or the code, not a discovery.
 
-**5 · Explore, one question per script [P4 · P5]**
+**5 · Explore, one question per script**
 
 ```text
 Propose 3–5 exploratory analyses for the question in QUESTION.md, in
@@ -68,7 +68,7 @@ yourself, and log what you see in `FINDINGS.md` as *exploratory*, including dead
 Read the diff: watch for silently dropped rows, changed filters, and tests chosen
 after seeing the data.
 
-**6 · Check one finding [V5]**
+**6 · Check one finding**
 Pick your most interesting finding. In a **fresh session**:
 
 ```text
@@ -79,7 +79,7 @@ different method. Report the result whether or not it holds.
 
 Update its status in `FINDINGS.md`: *checked* or *dropped*.
 
-**7 · Update [P6]**
+**7 · Update**
 Record decisions in `AGENTS.md`, fill in `README.md`, commit. Check `README.md`'s reproduce steps run from a clean clone.
 
 ## Chat only, or no AI

@@ -1,6 +1,6 @@
 # Test cases
 
-Real examples where **you already know the right answer** [V4 · Check known results].
+Real examples where **you already know the right answer**.
 They are how you find out whether the skill works, and whether it still works after
 you (or a new model version) change something.
 

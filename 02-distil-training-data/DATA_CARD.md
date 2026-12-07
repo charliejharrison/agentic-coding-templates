@@ -1,6 +1,6 @@
 # Data card
 
-Fill in when you release or reuse the dataset. Commit it alongside the data [Lab norm 4].
+Fill in when you release or reuse the dataset. Commit it alongside the data.
 
 - **Task:** <from TASK_SPEC.md>
 - **Inputs:** <source, accessions, licence, n>

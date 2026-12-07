@@ -18,18 +18,18 @@ environment, known-answer tests and one feature built through plan → build →
 
 ## Steps
 
-**0 · Set up [G1]**
+**0 · Set up**
 Copy the folder, `git init`, commit. Start your agent from inside it.
 
-**1 · Write the spec (20 min, no AI) [V1]**
+**1 · Write the spec (20 min, no AI)**
 Fill in `SPEC.md`. Keep the first version small: one input, one output, one
 known answer. "Out of scope" is as important as "Must".
 
-**2 · Gather [P1 · G2]**
+**2 · Gather**
 Put protocols and key papers in `docs/`. Put a *tiny* slice of data with a known
 answer in `data/test/`. Real data goes in `data/raw/`, then `chmod -R a-w data/raw`.
 
-**3 · Write context [P2]**
+**3 · Write context**
 Fill in `AGENTS.md` and `README.md`. Then ask the agent to review them:
 
 ```text
@@ -39,12 +39,12 @@ ambiguous, missing or contradictory that would make you guess while building thi
 
 Answer its questions by editing the files, not in chat, so the next session knows too.
 
-**4 · Write the tests first [V1 · V3]**
+**4 · Write the tests first**
 Replace the placeholder in `tests/test_known_answers.py` with your known answers from
 `SPEC.md`. You can ask the agent to draft them, but check every expected value
 yourself. Commit before any feature code exists.
 
-**5 · Plan the first feature [P3]**
+**5 · Plan the first feature**
 
 ```text
 Read AGENTS.md and SPEC.md. Plan the smallest piece that makes
@@ -55,21 +55,21 @@ you're unsure about. Don't write code yet.
 
 Edit the plan: cut scope, reject unneeded dependencies, answer its questions. Mark it approved.
 
-**6 · Build [P4]**
+**6 · Build**
 
 ```text
 Implement plans/001-<name>.md. Commit after each step with a clear message.
 Don't change existing tests. Run pytest at the end and show me the output.
 ```
 
-**7 · Check [P5 · V2 · V5]**
+**7 · Check**
 - Run `pytest tests/` yourself.
 - Read the whole diff (`git diff <start-commit>`). Look for edited tests, hard-coded
   paths, unrequested features, unpinned packages.
 - In a **fresh session**, ask: *"Review the changes since commit <hash> against SPEC.md
   and AGENTS.md. List problems; don't fix them."*
 
-**8 · Update [P6]**
+**8 · Update**
 Add decisions to `AGENTS.md` and commit.
 Repeat steps 5–8 for the next feature, one per session.
 

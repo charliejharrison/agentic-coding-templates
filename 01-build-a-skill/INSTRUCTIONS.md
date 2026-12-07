@@ -24,7 +24,7 @@ you do once, or something with no answer you could check.
 
 ## Steps
 
-**0 · Set up [G1]**
+**0 · Set up**
 
 ```bash
 cp -r 01-build-a-skill ~/projects/my-skill && cd ~/projects/my-skill
@@ -38,20 +38,20 @@ Claude Code looks for skills in `.claude/skills/`, so link it (or copy, on Windo
 mkdir -p .claude/skills && ln -s ../../.agents/skills/<skill-name> .claude/skills/<skill-name>
 ```
 
-**1 · Describe the task (20 min, no AI) [P1 · V1]**
+**1 · Describe the task (20 min, no AI)**
 Fill in `TASK_NOTES.md` yourself. Mark each step **D** (deterministic → script) or
 **J** (judgement → instruction). Then read `examples/qc-report/SKILL.md`.
 
-**2 · Collect test cases [V4 · V3]**
+**2 · Collect test cases**
 Put a small past input and the output you were happy with in `test-cases/case-01/`
 (see `test-cases/README.md`). Fill in `test-cases/trigger_prompts.md`, including
 near-misses that should *not* trigger the skill. Then protect the answers:
 `chmod -R a-w test-cases/case-*/expected`.
 
-**3 · Write context [P2]**
+**3 · Write context**
 Fill in `AGENTS.md`. Commit.
 
-**4 · Plan the skill [P3]**
+**4 · Plan the skill**
 
 ```text
 Read AGENTS.md, TASK_NOTES.md, test-cases/ and examples/qc-report/. Don't write code.
@@ -64,7 +64,7 @@ against test-cases/; and anything in TASK_NOTES.md you'd have to guess.
 Correct it: push **D** steps into scripts, cut scope creep, sharpen a vague description,
 answer its questions yourself. Mark it approved and commit.
 
-**5 · Write SKILL.md [Skills 2]**
+**5 · Write SKILL.md**
 
 ```text
 Following plans/001-skill-design.md, fill in SKILL.md, references/checks.md and
@@ -74,7 +74,7 @@ move detail to references/. No scripts yet.
 
 Read it as a new student would. Could you follow it without asking anyone?
 
-**6 · Script the deterministic steps [Skills 3 · P4 · V2]**
+**6 · Script the deterministic steps**
 
 ```text
 Write scripts/<name> for step <N> of SKILL.md. First write a test in tests/ that runs
@@ -85,7 +85,7 @@ Show me the test, then write the script and run it.
 Read the diff. The test must compare with `expected/`, not with the script's own output.
 `git status test-cases/` must be clean. Commit each script with its test.
 
-**7 · Test it as a user would [Skills 5 · V5 · P6]**
+**7 · Test it as a user would**
 In a **new session** (the author shouldn't grade its own work), check the skill is
 listed (`/skills` in Claude Code). Try every prompt in `trigger_prompts.md`; if it
 misfires, fix the `description`. Ask for the task on `case-01` in plain words and

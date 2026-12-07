@@ -1,6 +1,6 @@
 # Spec
 
-Write this by hand before any code [V1 · Specify first]. The agent builds against it;
+Write this by hand before any code. The agent builds against it;
 you check against it.
 
 ## Purpose

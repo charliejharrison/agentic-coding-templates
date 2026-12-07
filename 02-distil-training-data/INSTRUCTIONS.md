@@ -25,23 +25,23 @@ descriptions, tagging trait records.
 
 ## Steps
 
-**0 · Set up [G1 · G3]**
+**0 · Set up**
 Copy the folder, `git init`, commit. `pip install -r requirements.txt`.
 For API access: `ant auth login` or set `ANTHROPIC_API_KEY` in your shell, never in a
 file in the repo. API calls are billed separately from a Claude chat subscription.
 
-**1 · Specify the task (15 min, no AI) [V1]**
+**1 · Specify the task (15 min, no AI)**
 Fill in `TASK_SPEC.md`. Edit `schema.json` to your fields. Keep `evidence` and `confidence`:
 they make checking possible. Check your inputs can legally be sent to a model provider.
 
-**2 · Make a gold set (30 min, no AI) [V4]**
+**2 · Make a gold set (30 min, no AI)**
 Label 50+ inputs by hand into `data/gold/gold.jsonl`. Tedious, and the most valuable
 part of the afternoon. Then `chmod a-w data/gold/gold.jsonl`.
 
-**3 · Write context [P2]**
+**3 · Write context**
 Fill in `AGENTS.md`. Put your inputs in `data/inputs/` (JSONL: `id`, `group`, `text`).
 
-**4 · Pilot the teacher on 10 items [P3 · P5]**
+**4 · Pilot the teacher on 10 items**
 Edit `prompts/teacher_v1.md` with your rules for hard cases, then:
 
 ```bash
@@ -58,7 +58,7 @@ break the rules in TASK_SPEC.md and suggest changes to the prompt as
 prompts/teacher_v2.md. Do not run any API calls.
 ```
 
-**5 · Measure the teacher against gold [V5]**
+**5 · Measure the teacher against gold**
 Label the gold inputs, then:
 
 ```bash
@@ -68,7 +68,7 @@ python scripts/evaluate.py data/gold/gold.jsonl data/labels/teacher_v2.jsonl
 If the teacher misses your "good enough" bar from `TASK_SPEC.md`, a student trained on
 its labels will too. Iterate on the prompt or narrow the task before scaling up.
 
-**6 · Scale up and split [P3 · P4]**
+**6 · Scale up and split**
 Ask before you spend: estimate cost on 10 items first. Then:
 
 ```text
@@ -79,7 +79,7 @@ fixed seed, excluding every id in data/gold/. Include a test. Wait for my approv
 
 Read the diff. Check no gold id and no group appears in two splits.
 
-**7 · Record it [Lab norm 4 · P6]**
+**7 · Record it**
 Fill in `DATA_CARD.md` (model ID and prompt hash are in each label's `_meta`).
 Commit the prompts, scripts and data card. Commit the data too if
 it's small and shareable.

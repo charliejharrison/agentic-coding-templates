@@ -15,8 +15,7 @@ and you leave with something you can keep using in your own group.
 
 You are not expected to do all four. Pick one, and go as far as you get.
 
-[`PRINCIPLES.md`](PRINCIPLES.md) is a one-page summary of the morning talk. Each step
-in the instructions is tagged with the principle behind it, e.g. **[V3 · Protect the tests]**.
+[`PRINCIPLES.md`](PRINCIPLES.md) summarises the principles behind the templates on one page.
 
 ## Three ways in
 

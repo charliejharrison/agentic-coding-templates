@@ -1,6 +1,6 @@
 # Task spec
 
-Fill in by hand before using any model [V1 · Specify first].
+Fill in by hand before using any model.
 
 - **Task the small model will do:** <e.g. "Turn free-text GEO sample descriptions into
   structured fields: organism, tissue, cell type, condition, assay.">

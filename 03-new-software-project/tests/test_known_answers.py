@@ -1,4 +1,4 @@
-"""Tests against known answers from SPEC.md [V4].
+"""Tests against known answers from SPEC.md.
 
 Write these with the expected values from SPEC.md *before* the code exists.
 An agent may add tests here; it must never weaken them.
